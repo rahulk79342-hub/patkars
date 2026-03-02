@@ -1,0 +1,8 @@
+<svg width="320" height="72" viewBox="0 0 320 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="64" height="64" rx="16" fill="#0F2240"/>
+  <path d="M20 22H37.5C45.5 22 52 28.5 52 36.5C52 44.5 45.5 51 37.5 51H30V58H20V22Z" fill="#EAF2FF"/>
+  <path d="M30 42H37.5C40.54 42 43 39.54 43 36.5C43 33.46 40.54 31 37.5 31H30V42Z" fill="#95C11F"/>
+  <circle cx="55" cy="54" r="5" fill="#005EB8"/>
+  <text x="84" y="33" fill="#0F2240" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0.4">Patkars</text>
+  <text x="84" y="53" fill="#005EB8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4">DIGITAL SERVICES</text>
+</svg>
